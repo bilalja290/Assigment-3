@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emoji Display - Bilal Javed</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #emojiBox {
+            margin-top: 30px;
+            font-size: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Click a Button to Display an Emoji</h2>
+
+    <button onclick="showEmoji('😀')">Happy</button>
+    <button onclick="showEmoji('😢')">Sad</button>
+    <button onclick="showEmoji('😎')">Cool</button>
+    <button onclick="showEmoji('❤️')">Love</button>
+    <button onclick="showEmoji('🔥')">Fire</button>
+    <button onclick="showEmoji('😂')">Laugh</button>
+    <button onclick="showEmoji('😡')">Angry</button>
+    <button onclick="showEmoji('🤔')">Thinking</button>
+    <button onclick="showEmoji('😴')">Sleepy</button>
+
+    <div id="emojiBox"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
